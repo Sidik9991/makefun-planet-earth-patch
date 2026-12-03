@@ -2,9 +2,15 @@
 //
 // One patch note, in the straight voice of a release engineer: the Moon
 // now rises on schedule, and the known issue is that it still arrives
-// 50 minutes late every night and blames the tides. The joke is a true
-// fact — the Moon really does rise about 50 minutes later each day —
-// recast as a bug the release notes admit to and shrug at.
+// 50 minutes late every night and blames the tides. The joke works
+// because the lateness is a real fact, not an invented bug: the Moon
+// travels about 13 degrees east along its orbit each day, so Earth has
+// to spin roughly 50 extra minutes before the Moon clears the horizon
+// again — the "fix" can never land, because the delay is orbital
+// mechanics, not a scheduling slip. Blaming the tides is the second
+// layer: the tides are the Moon's own doing (its gravity pulls the
+// oceans), so the note has the culprit filing a complaint against its
+// own side effect.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
